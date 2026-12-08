@@ -38,7 +38,7 @@ English docs: [README.md](README.md).
 ## 安装
 
 ```bash
-dsh plugin --profile web add @liangjiehappy/dsh-plugin-cadpop
+dsh plugin --profile <profile> add @liangjiehappy/dsh-plugin-cadpop@0.1.15
 ```
 
 ## 配置

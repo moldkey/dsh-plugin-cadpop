@@ -1,7 +1,7 @@
 {
   "name": "@liangjiehappy/dsh-plugin-cadpop",
-  "version": "0.1.10",
-  "description": "CADPOP 在线 CAD 工具入口：模板清单、帮助中心、DFM 制造分析、编辑器与图纸工具页。只访问 cadpop.com。",
+  "version": "0.1.17",
+  "description": "CADPOP 在线 CAD 工具入口：参数化模板、在线编辑器、DFM 制造分析、图纸工具与 .cprt/.cdrw 格式规范。只访问 cadpop.com。",
   "type": "module",
   "main": "lib/index.js",
   "files": [
