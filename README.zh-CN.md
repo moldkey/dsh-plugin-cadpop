@@ -62,3 +62,20 @@ dsh plugin --profile <profile> add @liangjiehappy/dsh-plugin-cadpop@0.1.15
 - 不自动报价：DFM 价格以页面结果为准
 - 模板清单从 `/help/templates/` 解析，页面改版可能影响解析
 - 生成图纸等能力属于 cadpop 站内/其它插件，不在本插件范围
+
+## 安装与升级常见问题
+
+Windows 桌面端在包发布后 24 小时内升级，可能遇到：
+
+```
+[EPERM] operation not permitted, rename '...pnpm-workspace.yaml'
+```
+
+原因：pnpm 的 minimumReleaseAge（默认 24 小时）会把新版本写进 profile 的
+pnpm-workspace.yaml，而该文件此时被客户端占用。
+
+处理办法（任选其一）：
+
+1. 等发布满 24 小时再升级；
+2. 先在该文件 minimumReleaseAgeExclude 中加入 `@liangjiehappy/dsh-plugin-cadpop@x.y.z`，再升级；
+3. 关闭客户端后用命令行安装，安装完成再打开。

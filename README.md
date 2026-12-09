@@ -64,3 +64,14 @@ Zero-config works; the default base URL is `https://cadpop.com`.
 - No automatic pricing: DFM prices come from the page, never promised by the AI
 - Template list is parsed from `/help/templates/`; page redesigns may affect parsing
 - Drawing generation belongs to the site/other plugins, not this one
+
+## Install / upgrade troubleshooting
+
+On Windows, upgrading within 24h of a release may fail with:
+
+```
+[EPERM] operation not permitted, rename '...pnpm-workspace.yaml'
+```
+
+pnpm's minimumReleaseAge policy rewrites the profile workspace file, which can be locked by the client.
+Workarounds: wait 24h, add the version to minimumReleaseAgeExclude, or install with the client closed.
